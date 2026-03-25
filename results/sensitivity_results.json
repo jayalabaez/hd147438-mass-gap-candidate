@@ -1,0 +1,122 @@
+[
+  {
+    "label": "M2 > 2.3 Msun, M1=5.0+/-1.5 (fiducial G5 II/III)",
+    "threshold": 2.3,
+    "M1": 5.0,
+    "M1_sigma": 1.5,
+    "P_above": 98.9,
+    "M2_median": 3.9,
+    "M2_68ci": [
+      3.0,
+      7.8
+    ]
+  },
+  {
+    "label": "M2 > 3.0 Msun, M1=5.0+/-1.5 (fiducial G5 II/III)",
+    "threshold": 3.0,
+    "M1": 5.0,
+    "M1_sigma": 1.5,
+    "P_above": 82.7,
+    "M2_median": 3.9,
+    "M2_68ci": [
+      3.0,
+      7.8
+    ]
+  },
+  {
+    "label": "M2 > 5.0 Msun, M1=5.0+/-1.5 (fiducial G5 II/III)",
+    "threshold": 5.0,
+    "M1": 5.0,
+    "M1_sigma": 1.5,
+    "P_above": 30.7,
+    "M2_median": 3.9,
+    "M2_68ci": [
+      3.0,
+      7.8
+    ]
+  },
+  {
+    "label": "M2 > 3.0 Msun, M1=7.0+/-2.0 (earlier type)",
+    "threshold": 3.0,
+    "M1": 7.0,
+    "M1_sigma": 2.0,
+    "P_above": 97.1,
+    "M2_median": 4.7,
+    "M2_68ci": [
+      3.6,
+      9.1
+    ]
+  },
+  {
+    "label": "M2 > 5.0 Msun, M1=7.0+/-2.0 (earlier type)",
+    "threshold": 5.0,
+    "M1": 7.0,
+    "M1_sigma": 2.0,
+    "P_above": 43.2,
+    "M2_median": 4.7,
+    "M2_68ci": [
+      3.6,
+      9.1
+    ]
+  },
+  {
+    "label": "M2 > 2.3 Msun, M1=3.5+/-1.0 (lower mass)",
+    "threshold": 2.3,
+    "M1": 3.5,
+    "M1_sigma": 1.0,
+    "P_above": 91.3,
+    "M2_median": 3.2,
+    "M2_68ci": [
+      2.5,
+      6.7
+    ]
+  },
+  {
+    "label": "M2 > 3.0 Msun, M1=3.5+/-1.0 (lower mass)",
+    "threshold": 3.0,
+    "M1": 3.5,
+    "M1_sigma": 1.0,
+    "P_above": 58.7,
+    "M2_median": 3.2,
+    "M2_68ci": [
+      2.5,
+      6.7
+    ]
+  },
+  {
+    "label": "M2 > 3.0 Msun, M1=8.5+/-2.5 (pipeline value)",
+    "threshold": 3.0,
+    "M1": 8.5,
+    "M1_sigma": 2.5,
+    "P_above": 99.2,
+    "M2_median": 5.2,
+    "M2_68ci": [
+      4.0,
+      10.0
+    ]
+  },
+  {
+    "label": "M2 > 5.0 Msun, M1=8.5+/-2.5 (pipeline value)",
+    "threshold": 5.0,
+    "M1": 8.5,
+    "M1_sigma": 2.5,
+    "P_above": 54.9,
+    "M2_median": 5.2,
+    "M2_68ci": [
+      4.0,
+      10.0
+    ]
+  },
+  {
+    "label": "M2 > 3 Msun, M1=5.0+/-2.5 (wide prior)",
+    "threshold": 3.0,
+    "M1": 5.0,
+    "M1_sigma": 2.5,
+    "P_above": 74.4,
+    "M2_median": 3.9,
+    "M2_68ci": [
+      2.7,
+      7.9
+    ]
+  }
+]

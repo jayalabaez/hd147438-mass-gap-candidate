@@ -1,0 +1,72 @@
+{
+  "target": "HD 147438",
+  "f_M": 0.4566,
+  "M1_fiducial": 5.0,
+  "M2_min": 3.11,
+  "M1_at_WD_exclusion": 1.12,
+  "M1_at_NS_exclusion": 2.86,
+  "M1_at_BH_threshold": 11.54,
+  "tests": [
+    {
+      "scenario": "Main-sequence companion",
+      "test": "Photometric flux ratio test",
+      "M2_required": 3.11,
+      "note": "A 3.1 Msun MS star (Teff~7200 K, A-type) would be HOTTER than the G5 primary and contribute significant blue/UV flux. Against L~500 Lsun primary, the A-star contributes ~10% bolometric flux. Spectrally, it would introduce a blue continuum detectable via cross-correlation.",
+      "verdict": "EXCLUDED",
+      "reason": "MS companion would be hotter than primary, producing blue excess and SB2 cross-correlation signal. No SB2 detection in Gaia RVS."
+    },
+    {
+      "scenario": "White dwarf",
+      "test": "Mass ceiling test (Chandrasekhar limit)",
+      "M_chandrasekhar": 1.44,
+      "fM": 0.4566,
+      "M1_at_WD_exclusion": 1.12,
+      "M2_min_at_fiducial": 3.11,
+      "verdict": "EXCLUDED",
+      "reason": "At fiducial M1=5, M2_min=3.11 >> 1.44. WD excluded if M1 > 1.1 Msun. The observed luminosity (M_V ~ -1.8) firmly requires M1 > 3 Msun."
+    },
+    {
+      "scenario": "Neutron star",
+      "test": "Mass ceiling test (TOV limit)",
+      "M_tov": 2.3,
+      "M1_at_NS_exclusion": 2.86,
+      "M2_min_at_fiducial": 3.11,
+      "verdict": "MARGINAL",
+      "reason": "At fiducial M1=5, M2_min=3.11, which exceeds TOV (2.3) but only modestly. NS excluded if M1 > 2.9. At lower M1 bound (M1=3.5), M2_min may drop near TOV. NS scenario cannot be firmly excluded without better M1 constraint."
+    },
+    {
+      "scenario": "Hierarchical triple",
+      "test": "Mardling-Aarseth stability + photometric",
+      "P_outer_d": 483.584,
+      "e_outer": 0.46925,
+      "P_inner_max_d": 32.9,
+      "M2_split": [
+        1.55,
+        1.55
+      ],
+      "verdict": "UNLIKELY",
+      "reason": "Stability requires P_inner < 32.9 d. Two ~1.6 Msun MS or WD objects would need to contribute negligible light. Possible if both are WDs or NSs, but requires fine-tuning."
+    },
+    {
+      "scenario": "Stripped helium star",
+      "test": "UV excess + spectral signature",
+      "M2_required": 3.11,
+      "verdict": "DISFAVOURED",
+      "reason": "A 3.1 Msun stripped star would have Teff > 30000 K, producing strong UV/blue excess against the cool G-type primary. No GALEX coverage available. The hot companion would also contaminate blue spectral region detectably."
+    },
+    {
+      "scenario": "Astrometric artefact",
+      "test": "NSS solution quality",
+      "significance": 322.3,
+      "threshold": 5.0,
+      "RUWE": 2.833,
+      "verdict": "EXCLUDED",
+      "reason": "Significance = 322.3 (64\u00d7 threshold). RUWE = 2.83 (mildly elevated, expected for SB1). Period (483.6 d) and eccentricity (0.469) are physically plausible."
+    }
+  ],
+  "n_excluded": 3,
+  "n_marginal": 1,
+  "n_unlikely": 1,
+  "n_disfavoured": 1,
+  "claim_level": "MASS-GAP CANDIDATE (M2 ~ 3-5 Msun)"
+}

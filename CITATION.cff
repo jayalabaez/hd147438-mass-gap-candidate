@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this analysis, please cite the associated paper."
+title: "HD 147438: An SB1 Binary with a Probable Mass-Gap Companion from Gaia DR3"
+authors:
+  - family-names: Ayala-Baez
+    given-names: Joel
+    email: jayalabaez@gmail.com
+type: software
+license: MIT
+repository-code: "https://github.com/jayalabaez/hd147438-mass-gap-candidate"
+date-released: "2025-07-11"
